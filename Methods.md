@@ -1,10 +1,10 @@
-## <a id="Logical_reasoning">Logical reasoning</a>
+### <a id="Logical_reasoning">Logical reasoning</a>
 
-### Introduction
+**Introduction**
 
 Content forthcoming...
 
-### Elimination
+**Elimination**
 
 In contrast to the usual Curry-Howard setting in which entire conditional statements are encoded in a type family, statements and proofs in Isabelle/Isar may contain premises in the context, such that the application of an elimination rule to a goal does not bind all instances of the term being eliminated.
 
