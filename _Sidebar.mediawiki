@@ -1,4 +1,4 @@
-### Documentation
+Documentation
 
 <ul>
 <li><a href="">Theorem attributes</a></li>
