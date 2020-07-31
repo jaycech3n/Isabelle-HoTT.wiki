@@ -1,7 +1,8 @@
+Navigation
 <ul>
   <li>Documentation
     <ul>
-      <li>[Theorem attributes]()</li>
+      <li><a href="">Theorem attributes</a></li>
     </ul>
   </li>
 </ul>
