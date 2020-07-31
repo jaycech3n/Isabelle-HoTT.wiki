@@ -5,7 +5,7 @@
 **Methods:** `intro | intros`
 
 Apply introduction rules, i.e. those declared `[intr]` or `[intro]`.
-`intros` applies as many
+`intros` applies as many rules as it can before solving [side conditions](#side-conditions).
 
 ### Elimination
 
