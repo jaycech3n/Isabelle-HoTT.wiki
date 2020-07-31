@@ -1,4 +1,4 @@
-*This wiki is a work in progress.*
+*This wiki is a work in progress and will often be incomplete.*
 
 ### Documentation
 
