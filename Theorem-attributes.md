@@ -12,10 +12,11 @@ The following attributes declare rules to be used by the type-checking and infer
 - `[type]`
 
 The typechecker's behavior is strongly linked to the particular way the rules it uses are formulated.
-In particular, the order of the premises of a rule dictates whether a particular step is a check or an inference, and so care should be taken to properly analyze the flow of type information when declaring one of the above attributes to a rule.
+In particular, the order of the premises of a rule dictates whether a particular step is a check or an inference, and so care should be taken to properly analyze the flow of type information when declaring a rule with one of the attributes above.
 
 ### Logical reasoning
 
 - `[intro <n>]`
 - `[elim <args>]`
 
+See also [Methods§Logical reasoning](https://github.com/jaycech3n/Isabelle-HoTT/wiki/Methods#Logical_reasoning)
