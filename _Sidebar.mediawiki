@@ -1,5 +1,12 @@
-Documentation
+<div style="
+font-size: 16px;
+">
 
+<a href="https://github.com/jaycech3n/Isabelle-HoTT/wiki">Home</a>
+
+Documentation
 <ul>
-<li><a href="">Theorem attributes</a></li>
+  <li><a href="https://github.com/jaycech3n/Isabelle-HoTT/wiki/Theorem-attributes">Theorem attributes</a></li>
 </ul>
+
+</div>
