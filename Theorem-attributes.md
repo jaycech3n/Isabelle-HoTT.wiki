@@ -19,4 +19,4 @@ In particular, the order of the premises of a rule dictates whether a particular
 - `[intro <n>]`
 - `[elim <args>]`
 
-See also [Methods§Logical reasoning](https://github.com/jaycech3n/Isabelle-HoTT/wiki/Methods#Logical_reasoning)
+See also [Methods § Logical reasoning](https://github.com/jaycech3n/Isabelle-HoTT/wiki/Methods#logical-reasoning)
